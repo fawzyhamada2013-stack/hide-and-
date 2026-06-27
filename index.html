@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Hide & Seek</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="startScreen">
+
+<h1>🎮 لعبة الاستغماية</h1>
+
+<p>اختبئ لمدة <span id="hideCounter">10</span> ثوانٍ قبل أن يبدأ الباحث.</p>
+
+<button id="startBtn">
+ابدأ اللعبة
+</button>
+
+</div>
+
+<div id="hud">
+
+<div class="box">
+⏳ الاختباء:
+<span id="hideTime">10</span>
+</div>
+
+<div class="box">
+⌛ الوقت:
+<span id="timer">60</span>
+</div>
+
+<div class="box">
+👀 الحالة:
+<span id="status">اختبئ</span>
+</div>
+
+</div>
+
+<div id="message">
+اختبئ بسرعة...
+</div>
+
+<div id="game">
+
+<div id="player" class="character">
+
+<div class="hair"></div>
+
+<div class="head">
+
+<div class="eye left"></div>
+<div class="eye right"></div>
+
+<div class="mouth"></div>
+
+</div>
+
+<div class="body">
+
+<div class="arm left"></div>
+<div class="arm right"></div>
+
+<div class="leg left"></div>
+<div class="leg right"></div>
+
+</div>
+
+</div>
+
+<div id="enemy" class="character enemy">
+
+<div class="hair enemyHair"></div>
+
+<div class="head">
+
+<div class="eye left"></div>
+<div class="eye right"></div>
+
+<div class="mouth angry"></div>
+
+</div>
+
+<div class="body">
+
+<div class="arm left"></div>
+<div class="arm right"></div>
+
+<div class="leg left"></div>
+<div class="leg right"></div>
+
+</div>
+
+</div>
+
+<div class="tree t1">
+<div class="leaf"></div>
+<div class="trunk"></div>
+</div>
+
+<div class="tree t2">
+<div class="leaf"></div>
+<div class="trunk"></div>
+</div>
+
+<div class="tree t3">
+<div class="leaf"></div>
+<div class="trunk"></div>
+</div>
+
+<div class="bush b1"></div>
+<div class="bush b2"></div>
+<div class="bush b3"></div>
+
+<div class="rock r1"></div>
+<div class="rock r2"></div>
+<div class="rock r3"></div>
+
+<div class="house h1">
+<div class="roof"></div>
+<div class="home"></div>
+</div>
+
+<div class="house h2">
+<div class="roof"></div>
+<div class="home"></div>
+</div>
+
+</div>
+
+<div id="winScreen" class="result">
+
+<h1>🏆 فاز المختبئ</h1>
+
+<button onclick="location.reload()">
+إعادة اللعب
+</button>
+
+</div>
+
+<div id="loseScreen" class="result">
+
+<h1>😈 أمسك بك الباحث</h1>
+
+<button onclick="location.reload()">
+إعادة اللعب
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
